@@ -26,7 +26,8 @@ window.NOI_DUNG = {
   // Lời chúc: mỗi dòng là một câu. Muốn thêm dòng thì chép thêm một dòng giống vậy.
   loiChuc: [
     "Chúccc iuuu của anh có một mùa Nô En thật vuii vẻ nhé!",
-    "Cảm ơn em vì đã cho anh cơ hội bên cạnh em . Cảm ơn vì em không rời đi và đã chờ đợi anh ",
+    "Cảm ơn em vì đã cho anh cơ hội bên cạnh em . ",
+    "Cảm ơn vì em không rời đi và đã chờ đợi anh ",
     "Mong mùa đông này và các mùa đông sau ta vẫn sẽ mãi mãi bên nhau dù cho sau này có xảy ra chuyện gì đi nữa",
     "Và hãy luôn nhớ rằng sẽ luôn có một người luôn thương em và bên cạnh em dù cho có thế nào nhé Nô En của anh. ",
   ],
